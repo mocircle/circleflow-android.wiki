@@ -9,17 +9,33 @@ CircleFlow is a lightweight flow library for Android.
 In order to create a flow diagram, we provide an interface called ```FlowDefinition```.
 
 ## Flow Execution
-```FlowEngine``` is an interface regarding the flow execution. You can get it via ```CircleFlow.getEngine()```.
+```FlowEngine``` is an interface regarding the flow execution. 
 
-Execution a flow:
+To get the FlowEngine instance:
 ```
-CircleFlow.getEngine().executeFlow();
+FlowEngine engine = CircleFlow.getEngine();
+```
+
+To execute a flow:
+```
+engine.executeFlow();
+```
+
+To cancel a flow execution:
+```
+engine.cancel("flow-id");
 ```
 
 ## Flow Service
+To get FlowServies instance:
+```
+FlowServices services = CircleFlow.getServices();
+```
+
 * Android Service
 * Lifecycle Service
 * Signal Service
 
 ## Sample
+Please check the sample project for details:
 https://github.com/mocircle/circleflow-android/tree/master/flowsample
