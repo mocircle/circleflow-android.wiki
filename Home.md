@@ -1,12 +1,12 @@
 CircleFlow is a lightweight flow library for Android.
 
-## Node Types
+## Flow Definition
+In order to create a flow diagram, we provide an interface called ```FlowDefinition```.
+
+### Node Types
 * [Action Nodes](Action-Nodes)
 * [Control Nodes](Control-Nodes)
 * [Signal](Signal)
-
-## Flow Definition
-In order to create a flow diagram, we provide an interface called ```FlowDefinition```.
 
 ## Flow Execution
 ```FlowEngine``` is an interface regarding the flow execution. 
