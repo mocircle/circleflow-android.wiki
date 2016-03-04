@@ -1,29 +1,22 @@
-# CircleFlow
-
-A lightweight flow library for Android.
+CircleFlow is a lightweight flow library for Android.
 
 ## Node Types
-
-### Action Node
-#### Class: ActionNode
-#### Class: SubFlowNode
-#### Class: SignalBasedNode
-
-### Control Node
-#### Class: InitialNode
-#### Class: FinalNode
-#### Class: Decision
-#### Class: Merge
-#### Class: Fork
-#### Class: Join
-
-### Signal
-#### Class: LocalEvent
-#### Class: DeviceEvent
+* [Action Nodes](Action-Nodes)
+* [Control Nodes](Control-Nodes)
+* [Signal](Signal)
 
 ## Flow Definition
+In order to create a flow diagram, we provide an interface called ```FlowDefinition```.
+
 ## Flow Execution
+```FlowEngine``` is an interface regarding the flow execution. You can get it via ```CircleFlow.getEngine()```.
+
+Execution a flow:
+```
+CircleFlow.getEngine().executeFlow();
+```
+
 ## Flow Service
-### Service: Android Service
-### Service: Lifecycle Service
-### Service: Signal Service
+* Android Service
+* Lifecycle Service
+* Signal Service
