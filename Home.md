@@ -1,6 +1,6 @@
 CircleFlow is a lightweight flow library for Android.
 
-## Flow Definition
+## Definition
 In order to create a flow diagram, we provide an interface called ```FlowDefinition```.
 
 ### Node Types
@@ -8,7 +8,7 @@ In order to create a flow diagram, we provide an interface called ```FlowDefinit
 * [Control Nodes](Control-Nodes)
 * [Signal](Signal)
 
-## Flow Execution
+## Execution
 ```FlowEngine``` is an interface regarding the flow execution. 
 
 To get the FlowEngine instance:
@@ -26,7 +26,7 @@ To cancel a flow execution:
 engine.cancel("flow-id");
 ```
 
-## Flow Service
+## Service Hub
 To get FlowServies instance:
 ```
 FlowServices services = CircleFlow.getServices();
